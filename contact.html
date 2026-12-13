@@ -34,21 +34,26 @@
     <p><b>Phone</b> +254115001108</p>
     <a href="https://mail.google.com/mail/?view=cm&fs=1&to=samuelnjoroge01000@gmail.com" style="text-decoration: none;">Email me</a>
     <hr>
-    <form action=""  style="border: 1px solid #999; padding: 15px; width: 100%; border-radius: 3px;">
-        <label for="name"><b>Enter your name: </b></label> <br>
-        <input type="text" id="name" name="name" required><br><br>
-        <label for="email"><b>Email address:</b></label> <br/>
-        <input type="email" id="email" name="email" required><br><br>
-        <label for="message"><b>Enter your Message*:</b></label><br>
-        <textarea id="message" name="message" rows="5" cols="40" required></textarea><br><br>
-        <input type="checkbox" id="copy" name="copy">
-        <label for="copy">
-         <b>E-mail a copy of this message to your own address.</b>
-        </label>
-        <br>
+    <form id="message-form" action="" style="border: 1px solid #999; padding: 15px; width: 100%; border-radius: 3px;">
 
-        <input type="submit" value="Send" style="background-color: green; color: white; font-size: 20px; width: 100px;">
-    </form>
+    <label for="name"><b>Enter your name:</b></label><br>
+    <input type="text" id="name" name="name"><br><br>
+
+    <label for="email"><b>Email address:</b></label><br>
+    <input type="email" id="email" name="email"><br><br>
+
+    <label for="message"><b>Enter your Message*:</b></label><br>
+    <textarea id="message" name="message" rows="5" cols="40"></textarea><br><br>
+
+    <input type="checkbox" id="copy" name="copy">
+    <label for="copy">
+        <b>E-mail a copy of this message to your own address.</b>
+    </label>
+    <br><br>
+
+    <input type="submit" value="Send" style="background-color: green; color: white; font-size: 20px; width: 100px;">
+
+</form>
     <hr>
         <footer>
 
@@ -78,5 +83,6 @@
         </p>
 
     </footer>
+    <script src="main.js"></script>
 </body>
 </html>
